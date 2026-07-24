@@ -19,6 +19,7 @@ export enum AssetPaths {
     WORK_ASITE_LOGO = "assets/experience-images/asite-logo.png",
     WORK_TECORB_LOGO = "assets/experience-images/tecorb-logo.webp",
     WORK_PS_LOGO = "assets/experience-images/puresoftware-logo.png",
+    WORK_COFORGE_LOGO = "assets/experience-images/coforge.png",
     WORK_HM_LOGO = "assets/experience-images/happiest-minds-logo.png",
     WORK_HB_LOGO = "assets/experience-images/hestabit-logo.png",
     WORK_MHK_LOGO = "assets/projects-images/mhk-logo.png",
