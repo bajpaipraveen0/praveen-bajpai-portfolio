@@ -348,8 +348,8 @@ const JobExperience: ExperienceSection = {
                     locationType: "On-Site",
                     jobType: "Full-time",
                     workPoints: [
-                        "⚡ Leading the design and development of enterprise-grade airline applications using Angular, TypeScript, RxJS, NgRx, Angular Material, and REST APIs.",
-                        "⚡ Architecting scalable, reusable UI components and implementing state management with NgRx to deliver high-performance, maintainable applications for airline booking, passenger services, flight operations, and airport management.",
+                        "Leading the design and development of enterprise-grade airline applications using Angular, TypeScript, RxJS, NgRx, Angular Material, and REST APIs.",
+                        "Architecting scalable, reusable UI components and implementing state management with NgRx to deliver high-performance, maintainable applications for airline booking, passenger services, flight operations, and airport management.",
                         "Optimizing application performance, enforcing coding standards, and integrating enterprise APIs to build responsive, scalable, and user-centric solutions using Angular Material and modern frontend best practices.",
                     ]
                 }
@@ -362,9 +362,9 @@ const JobExperience: ExperienceSection = {
             positions: [
                 {
                     positionName: "Senior Software Engineer",
-                    duration: "Apr 2026 - July-2026",
-                    location: "Noida",
-                    locationType: "On-Site",
+                    duration: "MAy 2024 - July-2026",
+                    location: "Noida 62, India",
+                    locationType: "Remote",
                     jobType: "Full-time",
                     workPoints: [
                         "Developed enterprise healthcare applications using Angular, TypeScript, RxJS, and NgRx.",
@@ -382,8 +382,8 @@ const JobExperience: ExperienceSection = {
             positions: [
                 {
                     positionName: "Software Engineer",
-                    duration: "Jun 2021 - Mar 2026",
-                    location: "Noida, India",
+                    duration: "Jun 2021 - May 2024",
+                    location: "Noida 62, India",
                     locationType: "Remote",
                     jobType: "Full-time",
                     workPoints: [
@@ -403,7 +403,7 @@ const JobExperience: ExperienceSection = {
                 {
                     positionName: "Frontend Developer",
                     duration: "May 2019 - June 2021",
-                    location: "Noida, India",
+                    location: "Noida 63, India",
                     locationType: "On-Site",
                     jobType: "Full-time",
                     workPoints: [
@@ -430,7 +430,7 @@ const InternshipExperience: ExperienceSection = {
                 {
                     positionName: "UI Intern",
                     duration: "Jan 2018 - June 2018",
-                    location: "Noida, India",
+                    location: "Noida 63, India",
                     locationType: "On-Site",
                     jobType: "Full-time",
                     workPoints: [
