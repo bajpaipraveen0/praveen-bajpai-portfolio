@@ -168,7 +168,7 @@ This project can be deployed easily on:
 
 # 👨‍💻 About Me
 
-Results-driven Frontend Engineer with 6+ years of experience building scalable enterprise web applications using Angular, TypeScript, RxJS, and NgRx.
+Results-driven Frontend Engineer with 7+ years of experience building scalable enterprise web applications using Angular, TypeScript, RxJS, and NgRx.
 
 Specialized in:
 - Healthcare Applications
