@@ -36,6 +36,7 @@ export enum AssetPaths {
     ACHIEVEMENT_MTA_PIC = "assets/achievement-images/mta-certificate.jpg",
     ACHIEVEMENT_PM_PIC = "assets/achievement-images/project-management-certificate.jpg",
     ACHIEVEMENT_HEARST_PIC = "assets/achievement-images/hearst-certificate.png",
+    ACHIEVEMENT_DOTNET_PIC = "assets/achievement-images/dotnet-certificate.png",
     SIMPLE_ICONS = "assets/simple-icons",
     CONTACT_SVG = "assets/illustrations/ContactMe.svg",
     RESUME_SVG = "assets/illustrations/cv.svg",

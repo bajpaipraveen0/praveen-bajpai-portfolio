@@ -343,14 +343,14 @@ const JobExperience: ExperienceSection = {
             positions: [
                 {
                     positionName: "Technical Lead",
-                    duration: "July 2026 - Present",
+                    duration: "July 2026 - December 2026",
                     location: "Banglore, India",
                     locationType: "On-Site",
                     jobType: "Full-time",
                     workPoints: [
-                        "Leading the design and development of enterprise-grade airline applications using Angular, TypeScript, RxJS, NgRx, Angular Material, and REST APIs.",
+                        "Leading the design and development of enterprise-grade airline applications using Angular, TypeScript, RxJS, NgRx, Angular Material, Sitecore, and REST APIs.",
                         "Architecting scalable, reusable UI components and implementing state management with NgRx to deliver high-performance, maintainable applications for airline booking, passenger services, flight operations, and airport management.",
-                        "Optimizing application performance, enforcing coding standards, and integrating enterprise APIs to build responsive, scalable, and user-centric solutions using Angular Material and modern frontend best practices.",
+                        "Optimizing application performance, enforcing coding standards, and integrating enterprise APIs to build responsive, scalable, and user-centric solutions using Angular Material, PowerBI and modern frontend best practices.",
                     ]
                 }
             ]
@@ -482,6 +482,13 @@ const AwardInvolvement: CertificateSection = {
 // Achievement
 const AchievementInvolvement: CertificateSection = {
     entities:[
+        {
+            coverImagePath: AssetPaths.ACHIEVEMENT_DOTNET_PIC,
+            title: "Web Applications with ASP.NET",
+            description: "🚀 Happy to share that I have successfully completed **Web Applications with ASP.NET** certification through Coforge Journey. Continuously learning and expanding my skills towards full-stack development.",
+            issueDate: "01/12/20126",
+            issuer: "Coforge Limited"
+        },
         {
             coverImagePath: AssetPaths.ACHIEVEMENT_MTA_PIC,
             title: "Microsoft Technology Associate certification",
