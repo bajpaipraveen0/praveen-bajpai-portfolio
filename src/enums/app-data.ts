@@ -486,8 +486,25 @@ const AchievementInvolvement: CertificateSection = {
             coverImagePath: AssetPaths.ACHIEVEMENT_DOTNET_PIC,
             title: "Web Applications with ASP.NET",
             description: "🚀 Happy to share that I have successfully completed **Web Applications with ASP.NET** certification through Coforge Journey. Continuously learning and expanding my skills towards full-stack development.",
-            issueDate: "01/12/20126",
-            issuer: "Coforge Limited"
+            issueDate: "01/12/2026",
+            issuer: "Coforge Limited",
+            credintialUrl : "https://skillsoft.digitalbadges.skillsoft.com/01a69855-e39a-4e41-8f42-af2beae13b63#acc.ecEwCI8k"
+        },
+        {
+            coverImagePath: AssetPaths.ACHIEVEMENT_GCP_ASSOCIATE,
+            title: "Google Associate Cloud Engineer: Google Cloud Overview",
+            description: "🚀 Happy to share that I have successfully completed the **Google Cloud Platform Associate** certification through Coforge Journey. Continuously learning and expanding my skills towards cloud development.",
+            issueDate: "11/12/2026",
+            issuer: "Coforge Limited",
+            credintialUrl : "https://skillsoft.digitalbadges.skillsoft.com/54f13031-c3eb-4ddc-aa07-81271b16914c#acc.YlVZtwjn"
+        },
+        {
+            coverImagePath: AssetPaths.ACHIEVEMENT_AIGP_AI,
+            title: "AIGP: AI Concepts, System Types, & Governance",
+            description: "🚀 Happy to share that I have successfully completed the **AIGP: AI Concepts, System Types, & Governance** certification through Coforge Journey. Continuously learning and expanding my skills towards AI development.",
+            issueDate: "09/12/2026",
+            issuer: "Coforge Limited",
+            credintialUrl : "https://skillsoft.digitalbadges.skillsoft.com/d3cecd1d-b2ec-44cf-b8de-2a7f6ee150dc#acc.WdskXBPY"
         },
         {
             coverImagePath: AssetPaths.ACHIEVEMENT_MTA_PIC,

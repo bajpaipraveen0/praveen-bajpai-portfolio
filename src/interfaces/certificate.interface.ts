@@ -3,7 +3,8 @@ export interface Certificate {
     title: string,
     issuer: string,
     issueDate: string,
-    description?: string
+    description?: string,
+    credintialUrl?: string
 }
 export interface CertificateSection {
     entities: Certificate[];
