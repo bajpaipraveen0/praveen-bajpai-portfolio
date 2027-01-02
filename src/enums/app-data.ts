@@ -376,7 +376,7 @@ const JobExperience: ExperienceSection = {
             ]
         },
         {
-            orgLink: "https://www.happiestminds.com/",
+            orgLink: "https://www.happiestminds.com/press-releases/happiest-minds-technologies-to-acquire-digital-engineering-transformation-company-puresoftware-technologies/",
             orgLogoPath: AssetPaths.WORK_PS_LOGO,
             orgName: "Puresoftware Technologies",
             positions: [
